@@ -1,0 +1,28 @@
+﻿<Window x:Class="TextBox.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TextBox"
+        mc:Ignorable="d"
+        Title="MainWindow"
+        Height="720" 
+        Width="1280"
+        WindowState="Maximized">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <!-- <RowDefinition Height="Auto"/> -->
+        </Grid.RowDefinitions>
+        <TextBox Grid.Row="0"  Name="inputField" VerticalAlignment="Center" HorizontalAlignment="Center" Width="1280" Height="430" FontSize="25" AcceptsReturn="True" TextWrapping="Wrap" />
+        <Button Grid.Row="1" Name="actionButton" Width="100" Height="50" VerticalAlignment="Stretch" Content="run" FontSize="30" Click="actionButton_Click" HorizontalAlignment="Right" />
+        <TextBlock Grid.Row="2" Name="tbCounter" FontSize="20" Width="500" VerticalAlignment="Stretch" HorizontalAlignment="Left" Height="50"/>
+        <TextBlock Grid.Row="3" Name="tbWordCounter" FontSize="20" Width="500" VerticalAlignment="Stretch" HorizontalAlignment="Left" Height="100"/>
+        <!--   <ScrollViewer Grid.Row="3"  Width="1280" VerticalAlignment="Center" HorizontalAlignment="Center" Height="384">
+            <TextBlock Name="tbHello" FontSize="20" TextWrapping="Wrap" />
+        </ScrollViewer> -->
+    </Grid>
+</Window>
